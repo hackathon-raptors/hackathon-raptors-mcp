@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.speeddemon/hackathon-raptors",
+  "title": "Hackathon Raptors: interesting hackathons",
+  "description": "Find interesting, unusual online hackathons: Speed Demon II race, Raptors events, judging.",
+  "version": "1.2.0",
+  "websiteUrl": "https://speeddemon.dev/2027/",
+  "remotes": [{ "type": "streamable-http", "url": "https://speeddemon.dev/mcp" }]
+}
