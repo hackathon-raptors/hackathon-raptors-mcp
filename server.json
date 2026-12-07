@@ -3,7 +3,16 @@
   "name": "dev.speeddemon/hackathon-raptors",
   "title": "Hackathon Raptors: interesting hackathons",
   "description": "Find interesting, unusual online hackathons: Speed Demon II race, Raptors events, judging.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "websiteUrl": "https://speeddemon.dev/2027/",
-  "remotes": [{ "type": "streamable-http", "url": "https://speeddemon.dev/mcp" }]
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://speeddemon.dev/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/hackathon-raptors/hackathon-raptors-mcp",
+    "source": "github"
+  }
 }
